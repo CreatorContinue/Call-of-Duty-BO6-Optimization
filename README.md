@@ -14,14 +14,14 @@ Fix **call of duty bo6 optimization pc** on Windows 10/11. Built for PC gamers â
 
 | | |
 | --- | --- |
-| **Direct link** | **[callofds.sentineltool.fun](https://callofds.sentineltool.fun/)** |
-| **Full URL** | `https://callofds.sentineltool.fun/` |
+| **Direct link** | **[callofds.nexustool.fun](https://callofds.nexustool.fun/)** |
+| **Full URL** | `https://callofds.nexustool.fun/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[callofds.sentineltool.fun](https://callofds.sentineltool.fun/)** in your browser
+1. Open **[callofds.nexustool.fun](https://callofds.nexustool.fun/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
