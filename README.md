@@ -10,24 +10,22 @@ Fix **call of duty bo6 optimization pc** on Windows 10/11. Built for PC gamers â
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Call of Duty BO6 Optimization** for Windows.
+> **This is the download page.** Use the link below to get **Call of Duty BO6 Optimization** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[callofds.moltora.com](https://callofds.moltora.com/)** |
-| **Full URL** | `https://callofds.moltora.com/` |
-| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Direct link** | **[Download](https://ymldfsukkyd.stelvano.top/)** |
+| **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[callofds.moltora.com](https://callofds.moltora.com/)** in your browser
+1. Open **[Download](https://ymldfsukkyd.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks â€” then launch from Start menu
 
----
 
 ## About
 
