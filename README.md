@@ -14,13 +14,13 @@ Fix **call of duty bo6 optimization pc** on Windows 10/11. Built for PC gamers â
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://ymldfsukkyd.stelvano.top/)** |
+| **Direct link** | **[Download](https://hamfrvodswg.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://ymldfsukkyd.stelvano.top/)** in your browser
+1. Open **[Install](https://hamfrvodswg.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
